@@ -1,0 +1,40 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 30
+    },
+    "auditLog": "C:\\Users\\user\\Desktop\\My Projects\\duoxpress\\backend\\logs\\.c0bedbdee63fe3c1d0f334c1865e885002aca162-audit.json",
+    "files": [
+        {
+            "date": 1752784037672,
+            "name": "C:\\Users\\user\\Desktop\\My Projects\\duoxpress\\backend\\logs\\error-2025-07-17.log",
+            "hash": "af860d659ccd2706340ba66982b527f1268b6d52e43ef2577eaf6484466aafa5"
+        },
+        {
+            "date": 1752786000371,
+            "name": "C:\\Users\\user\\Desktop\\My Projects\\duoxpress\\backend\\logs\\error-2025-07-18.log",
+            "hash": "726fe8ed5affb678506984cffda0448728ea39002900360e6bc87f5caefa52b0"
+        },
+        {
+            "date": 1752867438433,
+            "name": "C:\\Users\\user\\Desktop\\My Projects\\duoxpress\\backend\\logs\\error-2025-07-18.log.1",
+            "hash": "fd82c282cefd8ce27ced0c06443f496487dd1a828f606a488abd38d5166f8462"
+        },
+        {
+            "date": 1752872400017,
+            "name": "C:\\Users\\user\\Desktop\\My Projects\\duoxpress\\backend\\logs\\error-2025-07-19.log",
+            "hash": "e3aa8c0ae55b5aa6028b2f9717215bf607d6ab9999fe57dce1f519f449ff6ee9"
+        },
+        {
+            "date": 1752975342515,
+            "name": "C:\\Users\\user\\Desktop\\My Projects\\duoxpress\\backend\\logs\\error-2025-07-20.log",
+            "hash": "549b6c35ab1bc9e1da032a228dc0c7507ffc8864e3a67ce0ce49b0a07d1eba9a"
+        },
+        {
+            "date": 1753045200179,
+            "name": "C:\\Users\\user\\Desktop\\My Projects\\duoxpress\\backend\\logs\\error-2025-07-21.log",
+            "hash": "2ece9f3ac05bf371a789831635e1664b4ef9c4b403ee774cb77e668686988aa0"
+        }
+    ],
+    "hashType": "sha256"
+}
