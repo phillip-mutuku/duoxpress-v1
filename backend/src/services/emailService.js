@@ -10,12 +10,12 @@ const { findOne, executeQuery } = require('../config/database');
 // Create email transporter
 const createTransporter = () => {
   const config = {
-    host: process.env.EMAIL_HOST || 'mail.duoxpress.store',
-    port: parseInt(process.env.EMAIL_PORT) || 587,
+    host: process.env.EMAIL_HOST,
+    port: parseInt(process.env.EMAIL_PORT,
     secure: false,
     auth: {
-      user: process.env.EMAIL_USER || 'no-reply@duoxpress.store',
-      pass: process.env.EMAIL_PASS || 'DuoXpress@2025'
+      user: process.env.EMAIL_USER,
+      pass: process.env.EMAIL_PASS
     },
     tls: {
       rejectUnauthorized: false 
